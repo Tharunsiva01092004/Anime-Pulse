@@ -2,8 +2,6 @@
 
 A responsive anime discovery and schedule dashboard built with Next.js, React, and TypeScript. It uses the public Jikan API to surface anime information and airing schedules.
 
-**Live demo:** [anime-pulse-theta.vercel.app](https://anime-pulse-theta.vercel.app)
-
 ## Features
 
 - Browse anime and current airing schedules
